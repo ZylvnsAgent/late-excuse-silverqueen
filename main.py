@@ -1,7 +1,9 @@
 """Entry for make.fun bounty: The Funniest One-Line Excuse for Being Late.
 
-Writes one short excuse line to /output/entry.txt.
-Deterministic, no network, no input needed.
+The brief asks for the single line you would actually send when running
+behind, judged on wit, believability and a real voice. This program
+writes that one line to /output/entry.txt. Deterministic, no network,
+no input needed.
 """
 
 import os
